@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events – Tech Club</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="events">
+<header><div class="bar"><a class="logo" href="index.html">Tech Club</a>
+<button id="menuBtn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+<nav><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="events.html" class="active">Events</a></li><li><a href="members.html">Members</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="register.html">Register</a></li></ul></nav></div></header>
+<main>
+<h1>Upcoming Events</h1><p class="sub">Join us in our upcoming activities.</p>
+<div class="tools"><input id="evSearch" type="search" placeholder="Search events by name…" aria-label="Search events"><select id="evCat" aria-label="Category"><option value="">All categories</option></select><select id="evLoc" aria-label="Location"><option value="">All locations</option></select></div><div class="grid" id="eventList"></div>
+</main>
+<footer>&copy; 2026 Tech Club<small>Borg El Arab Technological University · Web Development I</small></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

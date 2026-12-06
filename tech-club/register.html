@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Registration – Tech Club</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="register">
+<header><div class="bar"><a class="logo" href="index.html">Tech Club</a>
+<button id="menuBtn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+<nav><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="events.html">Events</a></li><li><a href="members.html">Members</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="register.html" class="active">Register</a></li></ul></nav></div></header>
+<main>
+<h1>Event Registration</h1><p class="sub">Fill in the form to reserve your seat.</p>
+<div id="successMsg" class="success hidden" role="status"></div>
+<form id="regForm" novalidate>
+<div class="field"><label for="event">Event *</label><select id="event" name="event"><option value="">Choose an event</option></select><span class="error"></span></div>
+<div class="field"><label for="name">Full name *</label><input id="name" name="name" type="text" autocomplete="name"><span class="error"></span></div>
+<div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email"><span class="error"></span></div>
+<div class="field"><label for="studentId">Student ID *</label><input id="studentId" name="studentId" type="text" inputmode="numeric"><span class="error"></span></div>
+<div class="field"><label for="phone">Mobile number *</label><input id="phone" name="phone" type="tel" placeholder="01xxxxxxxxx"><span class="error"></span></div>
+<div class="field"><label for="level">Level *</label><select id="level" name="level"><option value="">Choose level</option><option>First</option><option>Second</option><option>Third</option><option>Fourth</option></select><span class="error"></span></div>
+<div class="field"><div class="chk"><input id="agree" name="agree" type="checkbox"><label for="agree">I confirm that the information is correct *</label></div><span class="error"></span></div>
+<button class="btn" type="submit">Register</button> <a class="btn alt" href="registrations.html">My registrations</a>
+</form>
+</main>
+<footer>&copy; 2026 Tech Club<small>Borg El Arab Technological University · Web Development I</small></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

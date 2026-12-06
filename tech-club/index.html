@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home – Tech Club</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<header><div class="bar"><a class="logo" href="index.html">Tech Club</a>
+<button id="menuBtn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+<nav><ul><li><a href="index.html" class="active">Home</a></li><li><a href="about.html">About</a></li><li><a href="news.html">News</a></li><li><a href="events.html">Events</a></li><li><a href="members.html">Members</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="register.html">Register</a></li></ul></nav></div></header>
+<main>
+<section class="hero"><h1>Welcome to Tech Club</h1><p>A student community at Borg El Arab Technological University where we learn, build and share technology together.</p><a class="btn" href="events.html">Upcoming Events</a> <a class="btn alt" style="color:#f4f0e8;border-color:#f4f0e8" href="register.html">Join an Event</a></section>
+<p class="sub"><strong id="statMembers">0</strong> core members · <strong id="statEvents">0</strong> upcoming events</p>
+<h2>Latest News</h2><div class="grid" id="homeNews"></div><p style="margin-top:12px"><a href="news.html">All news &rarr;</a></p>
+<h2>Next Events</h2><div class="grid" id="homeEvents"></div><p style="margin-top:12px"><a href="events.html">All events &rarr;</a></p>
+</main>
+<footer>&copy; 2026 Tech Club<small>Borg El Arab Technological University · Web Development I</small></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -11,7 +11,8 @@ const emailOk=v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
 
 document.addEventListener("DOMContentLoaded",()=>{
 const btn=$("#menuBtn"),nav=$("nav");
-btn.addEventListener("click",()=>{const o=nav.classList.toggle("open");btn.setAttribute("aria-expanded",o)});
+btn.addEventListener("click",()=>{const o=nav.classList.toggle("open");btn.setAttribute("aria-expanded",o)}); 
+$("nav ul").insertAdjacentHTML("beforeend",'<li><a href="team.html"'+(document.body.dataset.page==="team"?' class="active"':'')+'>Our Team</a></li>');
 const page=document.body.dataset.page;
 const sorted=[...EVENTS].sort((a,b)=>a.date.localeCompare(b.date));
 
